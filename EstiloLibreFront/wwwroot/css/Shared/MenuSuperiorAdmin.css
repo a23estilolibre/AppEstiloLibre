@@ -1,0 +1,34 @@
+﻿/* MenuSuperiorAdmin - Gradiente oscuro con rosa chicle */
+
+/*.appbar-admin {
+    background: linear-gradient(135deg, #2F2F2F 0%, #1A1A1A 100%);
+}
+
+    .appbar-admin .mud-icon-root,
+    .appbar-admin .mud-button,
+    .appbar-admin .mud-menu {
+        color: white;
+    }
+
+    .appbar-admin .mud-menu-item:hover {
+        background-color: rgba(255, 159, 209, 0.08);
+    }
+
+.user-info-admin {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+}
+
+    .user-info-admin:hover {
+        background-color: rgba(255, 159, 209, 0.15);
+    }
+
+@media (max-width: 960px) {
+    .appbar-admin .mud-chip {
+        display: none;
+    }
+}*/

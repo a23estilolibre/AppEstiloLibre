@@ -1,0 +1,45 @@
+﻿@inherits LayoutComponentBase
+
+<MudThemeProvider Theme="this._temaPersonalizado"/>
+<MudPopoverProvider />
+<MudDialogProvider />
+<MudSnackbarProvider />
+<link href="css/Layout/MainLayout.css" rel="stylesheet" />
+
+<MudLayout>
+    <MenuLateral @ref="this.MenuLateral" />
+
+    <MudMainContent>       
+        <CascadingValue Value="this">
+            <MenuSuperior />
+            @Body
+        </CascadingValue>
+    </MudMainContent>
+</MudLayout>
+
+@code {
+    #region ***** DEPENDENCIAS *****
+    #endregion
+
+    #region ***** PROPIEDADES PRIVADAS *****
+    public MenuLateral? MenuLateral { get; set; }
+    private MudTheme _temaPersonalizado = new MudTheme()
+    {
+        PaletteLight = new PaletteLight()
+        {
+            Primary = "#5C6BC0",
+            Secondary = "#777777",
+            Tertiary = "#FFFFFF",
+        }
+    };
+    #endregion
+
+    #region ***** PROPIEDADES PÚBLICAS *****
+    #endregion
+
+    #region ***** MÉTODOS PÚBLICOS *****
+    #endregion
+
+    #region ***** MÉTODOS PRIVADOS *****
+    #endregion
+}

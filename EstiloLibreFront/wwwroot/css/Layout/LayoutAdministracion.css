@@ -1,0 +1,25 @@
+﻿/* LayoutAdministracion - Gradiente oscuro + rosa chicle */
+
+/*.contenido-admin {
+    min-height: calc(100vh - 64px);
+    background-color: #f5f5f5;
+}
+
+.appbar-admin {
+    background: linear-gradient(135deg, #2F2F2F 0%, #1A1A1A 100%);
+}
+
+.mud-nav-link:hover {
+    background-color: rgba(255, 159, 209, 0.08);
+}
+
+.mud-nav-link.active {
+    background-color: rgba(255, 159, 209, 0.12);
+    color: #FF9FD1;
+}
+
+@media (max-width: 960px) {
+    .contenido-admin {
+        padding: 8px !important;
+    }
+}*/
